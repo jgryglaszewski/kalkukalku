@@ -1,0 +1,1 @@
+create_clock -name Bob -period 10 [get_ports clk];
